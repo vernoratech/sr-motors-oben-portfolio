@@ -11,6 +11,9 @@ import Ownership from "./pages/Ownership";
 import Contact from "./pages/Contact";
 import ElectricScooters from "./pages/ElectricScooters";
 
+// Components
+import CookieConsent from "./components/ui/CookieConsent";
+
 // Scroll to top on route change
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -26,6 +29,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
+      <CookieConsent />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
